@@ -1,0 +1,60 @@
+
+# Laravel
+*.log
+.DS_Store
+.env
+.env.backup
+.env.production
+.env.testing
+.env.*
+!.env.example
+.phpactor.json
+.phpunit.result.cache
+
+# IDE
+/.codex
+/.cursor/
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+
+# Dependencies
+/auth.json
+/node_modules
+/vendor
+
+# Public assets
+/public/build
+/public/fonts-manifest.dev.json
+/public/hot
+/public/storage
+
+# Storage
+/storage/*.key
+/storage/pail
+/storage/logs/*.log
+/storage/app/public/products/
+/public/uploads/products/
+
+# Database lokal
+/database/*.sqlite*
+/database/*.db
+
+# Temporary files
+_ide_helper.php
+Homestead.json
+Homestead.yaml
+Thumbs.db
+*.bak
+*.bak.php
+
+# File sementara CMD
+/first()
+/password)
+/.findstr
+
+/app.zip
+/backup-payment/
+/get()
